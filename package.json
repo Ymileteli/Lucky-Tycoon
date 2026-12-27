@@ -1,0 +1,31 @@
+{
+  "name": "lucky-tycoon",
+  "version": "1.0.0",
+  "main": "main.cjs",
+  "private": true,
+  "scripts": {
+    "prepare-game": "node prepare.cjs",
+    "build:win": "electron-builder --win nsis --x64"
+  },
+  "dependencies": {
+    "three": "0.160.0"
+  },
+  "devDependencies": {
+    "electron": "33.4.11",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.luckytycoon.game",
+    "productName": "Lucky Tycoon 3D",
+    "files": [
+      "main.cjs",
+      "game/**/*"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
